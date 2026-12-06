@@ -32,7 +32,7 @@ Edit `profile/README.md` for the landing page shown on github.com/LethalModding.
 
 ## Maintaining
 
-There is no build. Before committing, run `gitleaks git --redact --no-banner` and open every link in `profile/README.md`. Update the profile's Projects or Archived table in the same commit whenever a repo is created or archived. Concrete is archived and Mortar is its successor; the profile says Mortar supports Stardew Valley today with Lethal Company planned, so change that only when Mortar's catalog changes. Workflow actions are pinned to a full commit SHA.
+There is no build. Before committing, run `gitleaks git --redact --no-banner` and open every link in `profile/README.md`. Update the profile's Projects or Archived table in the same commit whenever a repo is created or archived. Concrete is archived and Mortar is its successor.
 
 ## License
 
